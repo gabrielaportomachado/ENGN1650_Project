@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -672,14 +672,6 @@
     [
       "9d78d411-236b-46ef-8459-39fa666c8b0b",
       "sv1"
-    ],
-    [
-      "3fff1794-8ba3-480a-8294-e6ea5abd4c2b",
-      "ADC_Interface"
-    ],
-    [
-      "8a9460a7-eca9-45bc-8717-ae29b257f03b",
-      "ASIC_Interface"
     ]
   ],
   "text_variables": {},
