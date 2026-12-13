@@ -569,6 +569,10 @@
       {
         "netclass": "Power",
         "pattern": "/ASIC_VDD"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GNDA"
       }
     ]
   },
